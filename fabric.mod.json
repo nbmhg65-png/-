@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mushroombot",
+  "version": "${version}",
+  "name": "MushroomBot",
+  "description": "Client-side brown giant mushroom farm automation.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.mushroombot.MushroomBotClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
